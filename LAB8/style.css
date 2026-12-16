@@ -1,0 +1,142 @@
+
+/* 1. Force sharp, straight corners across every element */
+* {
+  border-radius: 0 !important;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: #0f172a;
+}
+
+/* 2. Custom Navbar Styling */
+#mainNav {
+  background-color: #0f172a !important;
+  border-bottom: 2px solid #10b981;
+}
+
+#mainNav .nav-link {
+  text-transform: uppercase;
+  font-size: 0.85rem;
+  letter-spacing: 0.08em;
+  font-weight: 600;
+}
+
+#mainNav .nav-link.active,
+#mainNav .nav-link:hover {
+  color: #10b981 !important;
+}
+
+/* 3. Custom Brand Color Overrides (Replaces default Bootstrap Blue) */
+.text-primary {
+  color: #059669 !important;
+}
+
+.text-info {
+  color: #10b981 !important;
+}
+
+.bg-info {
+  background-color: #10b981 !important;
+  color: #0f172a !important;
+}
+
+.btn-primary,
+.btn-info {
+  background-color: #10b981 !important;
+  border: 2px solid #10b981 !important;
+  color: #0f172a !important;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.btn-primary:hover,
+.btn-info:hover {
+  background-color: #059669 !important;
+  border-color: #059669 !important;
+  color: #ffffff !important;
+}
+
+.btn-outline-primary {
+  border: 2px solid #0f172a !important;
+  color: #0f172a !important;
+  font-weight: 600;
+}
+
+.btn-outline-primary:hover {
+  background-color: #0f172a !important;
+  color: #10b981 !important;
+}
+
+.btn-outline-light {
+  border: 2px solid #ffffff !important;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  font-weight: 600;
+}
+
+/* 4. Hero Section with Subtle Tech-Grid Background */
+.hero-section {
+  min-height: 100vh;
+  padding: 130px 0 90px;
+  background-color: #0f172a;
+  background-image:
+    linear-gradient(rgba(16, 185, 129, 0.07) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(16, 185, 129, 0.07) 1px, transparent 1px);
+  background-size: 40px 40px;
+  border-bottom: 4px solid #10b981;
+}
+
+/* Sharp Stat Boxes in Hero */
+.highlight-box {
+  background-color: #1e293b;
+  border: 1px solid #334155;
+  border-left: 4px solid #10b981;
+}
+
+/* 5. Sharp Cards & Contact Box with Solid Offset Shadows */
+.service-card,
+#contact .card,
+.accordion {
+  border: 2px solid #0f172a !important;
+  box-shadow: 6px 6px 0px #10b981 !important;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.service-card:hover {
+  transform: translate(-3px, -3px);
+  box-shadow: 9px 9px 0px #0f172a !important;
+}
+
+/* 6. Accordion & Form Inputs */
+.accordion-button:not(.collapsed) {
+  background-color: #0f172a;
+  color: #10b981;
+}
+
+.form-control,
+.form-select {
+  border: 1px solid #0f172a;
+}
+
+.form-control:focus,
+.form-select:focus {
+  border-color: #10b981;
+  box-shadow: 3px 3px 0px #10b981;
+}
+
+/* 7. Modal & Footer */
+.modal-content {
+  border: 2px solid #0f172a;
+  box-shadow: 8px 8px 0px #10b981;
+}
+
+footer {
+  background-color: #0f172a !important;
+  border-top: 3px solid #10b981;
+}
