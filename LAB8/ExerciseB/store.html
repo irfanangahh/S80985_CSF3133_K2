@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TechZone Gadget Store</title>
+
+<!-- Google Fonts: Inter for body, Montserrat for headings -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=Montserrat:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+<link rel="stylesheet" href="themes.css">
+</head>
+<body>
+<!--
+Error 1 (store.html, Line 4): missing viewport meta tag -> added after the charset tag
+Error 2 (store.html, Line 6): rel="stylesheets" -> rel="stylesheet"
+Error 3 (store.html, Line 8): bootstrap.min.cs -> bootstrap.min.css (wrong file name)
+Error 4 (store.html, Line 6-8): theme.css was linked before Bootstrap -> moved after Bootstrap so it can override
+Error 5 (store.html, Line 9): bootstrap.min.js -> bootstrap.bundle.min.js (the bundle includes Popper)
+Error 6 (store.html, Line 9): script was inside head -> moved just before the closing body tag
+Error 7 (store.html, Line 12): navbar has no navbar-expand-lg -> added so the menu becomes a horizontal bar on laptop
+Error 8 (store.html, Line 12): navbar content was not inside a container -> added div.container
+Error 9 (store.html, Line 14): data-toggle -> data-bs-toggle (Bootstrap 4 attribute)
+Error 10 (store.html, Line 15): data-target -> data-bs-target (Bootstrap 4 attribute)
+Error 11 (store.html, Line 26): div.row was not inside a container -> wrapped with div.container
+Error 12 (store.html, Line 27): col-md-13 does not exist (max is 12) -> col-md-6
+Error 13 (store.html, Line 30): img had no img-fluid and no alt -> added both
+Error 14 (store.html, Line 41, 50, 59): btn-primary-btn is an invented class -> btn btn-cart
+Error 15 (store.html, Line 68): form-controls -> form-control
+Error 16 (store.html, Line 72): type="text" for email -> type="email"
+Error 17 (theme.css, Line 1): root -> :root (missing colon)
+Error 18 (theme.css, Line 2): missing semicolon after the colour value
+Error 19 (theme.css, Line 7): text-align: centre -> center
+Error 20 (theme.css, Line 10): missing semicolon after 20px
+Error 21 (theme.css, Line 13): .card:hovered -> .card:hover
+-->
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg navbar-dark navbar-store sticky-top">
+  <div class="container">
+    <a class="navbar-brand" href="#home">TechZone</a>
+
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse justify-content-end" id="menu">
+      <ul class="navbar-nav align-items-lg-center">
+        <li class="nav-item"><a class="nav-link active" href="#home">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="#products">Products</a></li>
+        <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+        <li class="nav-item ms-lg-3">
+          <button type="button" class="btn btn-cart btn-sm position-relative" data-bs-toggle="modal" data-bs-target="#cartModal">
+            Cart
+            <span id="cartCount" class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-danger">0</span>
+          </button>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- HEADER -->
+<header id="home" class="store-header py-5">
+  <div class="container">
+    <div class="row align-items-center g-4">
+      <div class="col-md-6">
+        <h1>Welcome to TechZone</h1>
+        <p>Gadgets for students, at student prices. Free campus delivery for orders above RM 100.</p>
+        <a href="#products" class="btn btn-cart">Shop Now</a>
+      </div>
+      <div class="col-md-6">
+        <img class="img-fluid rounded" alt="Illustration of a laptop"
+        src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20600%20300'%3E%3Crect%20width='600'%20height='300'%20fill='%231E1B4B'/%3E%3Crect%20x='110'%20y='50'%20width='380'%20height='170'%20rx='8'%20fill='%236D28D9'/%3E%3Crect%20x='135'%20y='75'%20width='330'%20height='120'%20fill='%23C4B5FD'/%3E%3Crect%20x='60'%20y='235'%20width='480'%20height='14'%20rx='7'%20fill='%23ffffff'/%3E%3Ccircle%20cx='480'%20cy='60'%20r='25'%20fill='%23FBBF24'/%3E%3C/svg%3E">
+      </div>
+    </div>
+  </div>
+</header>
+
+<main>
+  <!-- PRODUCTS -->
+  <section id="products" class="py-5">
+    <div class="container">
+      <h2 class="section-title">Our Products</h2>
+      <p class="text-muted">Prices include the student discount.</p>
+
+      <div class="row row-cols-1 row-cols-sm-2 row-cols-lg-3 g-4">
+        <div class="col">
+          <div class="card h-100">
+            <div class="card-img-top product-pic pic1"></div>
+            <div class="card-body">
+              <h3 class="card-title h5">Wireless Mouse</h3>
+              <p class="card-text">Silent clicks, 18-month battery.</p>
+              <p class="price">RM 39.00</p>
+            </div>
+            <div class="card-footer bg-white border-0 pb-3">
+              <button type="button" class="btn btn-cart w-100 add-btn" data-name="Wireless Mouse" data-price="39">Add to Cart</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="col">
+          <div class="card h-100">
+            <div class="card-img-top product-pic pic2"></div>
+            <div class="card-body">
+              <h3 class="card-title h5">USB-C Hub</h3>
+              <p class="card-text">7 ports, HDMI and card reader.</p>
+              <p class="price">RM 89.00</p>
+            </div>
+            <div class="card-footer bg-white border-0 pb-3">
+              <button type="button" class="btn btn-cart w-100 add-btn" data-name="USB-C Hub" data-price="89">Add to Cart</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="col">
+          <div class="card h-100">
+            <div class="card-img-top product-pic pic3"></div>
+            <div class="card-body">
+              <h3 class="card-title h5">Laptop Stand</h3>
+              <p class="card-text">Aluminium, folds flat, 6 heights.</p>
+              <p class="price">RM 59.00</p>
+            </div>
+            <div class="card-footer bg-white border-0 pb-3">
+              <button type="button" class="btn btn-cart w-100 add-btn" data-name="Laptop Stand" data-price="59">Add to Cart</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="py-5 bg-light-purple">
+    <div class="container">
+      <h2 class="section-title">Contact Us</h2>
+      <form>
+        <div class="mb-3">
+          <label for="name" class="form-label">Name</label>
+          <input type="text" class="form-control" id="name">
+        </div>
+        <div class="mb-3">
+          <label for="email" class="form-label">Email</label>
+          <input type="email" class="form-control" id="email">
+        </div>
+        <button type="submit" class="btn btn-primary">Send</button>
+      </form>
+    </div>
+  </section>
+</main>
+
+<!-- CART MODAL -->
+<div class="modal fade" id="cartModal" tabindex="-1" role="dialog" aria-labelledby="cartTitle" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h3 class="modal-title h5" id="cartTitle">Your Cart</h3>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body">
+        <ul id="cartList" class="list-group mb-3"></ul>
+        <p class="fw-bold mb-0">Total: RM <span id="cartTotal">0.00</span></p>
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- TOAST -->
+<div class="toast-container position-fixed bottom-0 end-0 p-3">
+  <div id="cartToast" class="toast" role="alert" aria-live="assertive" aria-atomic="true">
+    <div class="toast-header">
+      <strong class="me-auto">TechZone</strong>
+      <button type="button" class="btn-close" data-bs-dismiss="toast" aria-label="Close"></button>
+    </div>
+    <div class="toast-body" id="toastText"></div>
+  </div>
+</div>
+
+<footer>
+  <div class="container">
+    <p class="mb-1">TechZone Gadget Store, Kuala Nerus, Terengganu</p>
+    <p class="mb-0">&copy; 2026 TechZone Gadget Store</p>
+  </div>
+</footer>
+
+<!-- Bootstrap bundle first, then my script -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="js/store.js"></script>
+</body>
+</html>
