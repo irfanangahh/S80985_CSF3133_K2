@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>EcoKampus Volunteer Day</title>
+<link rel="stylesheet" href="lab7_ExerA.css">
+</head>
+<body>
+<!--
+Error 1 (Line 8): .banner position: static -> relative, so the title can be placed on the image
+Error 2 (Line 12): background-color rgb(0, 0, 0) is solid black -> rgba(0, 0, 0, 0.5) to make it transparent
+Error 3 (Line 39): getElementsByClassName("slides") -> "slide" (wrong class name)
+Error 4 (Line 44): slideIndex > slides.length resets to 1 and skips the first slide -> use slideIndex 0 for the first slide
+Error 5 (Line 45): slides[slideIndex] goes out of range after the last slide -> reset index to 0 before showing
+Error 6 (Line 46): setTimeout(showSlides(), 3000) calls the function at once -> setTimeout(showSlides, 3000)
+Error 7 (Line 51): getElementById("Join") -> "join" (id is case sensitive)
+Error 8 (Line 52): progress <= 100 allows 110 -> progress < 100
+Error 9 (Line 54): width = progress has no unit -> progress + "%"
+Error 10 (Line 58): querySelector("collapsible") -> ".collapsible" (missing dot for class)
+Error 11 (Line 61): if (panel.style.display = "block") uses = -> === to compare
+-->
+
+<!-- Side navigation (fixed on the left) -->
+<nav class="sidenav">
+  <a href="#home">Home</a>
+  <a href="#photos">Photos</a>
+  <a href="#progress">Progress</a>
+  <a href="#faq">FAQ</a>
+</nav>
+
+<div class="main">
+
+  <!-- Banner with text on the image -->
+  <div class="banner" id="home">
+    <img src="banner.jpg" alt="Students cleaning the beach">
+    <h1 class="banner-text">EcoKampus Volunteer Day</h1>
+  </div>
+
+  <!-- Automatic slideshow -->
+  <div id="photos">
+    <h2>Event Photos</h2>
+    <div class="slide"><img src="photo1.jpg" alt="Beach clean-up"></div>
+    <div class="slide"><img src="photo2.jpg" alt="Tree planting"></div>
+    <div class="slide"><img src="photo3.jpg" alt="Recycling booth"></div>
+  </div>
+
+  <!-- Progress bar -->
+  <div id="progress">
+    <h2>Volunteer Registration Progress</h2>
+    <div class="progress-container">
+      <div class="progress-bar" id="bar"></div>
+    </div>
+    <p id="percent">0%</p>
+    <p id="fullMessage"></p>
+    <button id="join">Join as Volunteer</button>
+    <button id="reset">Reset</button>
+  </div>
+
+  <!-- FAQ -->
+  <div id="faq">
+    <h2>Frequently Asked Questions</h2>
+
+    <button class="collapsible">Who can join?</button>
+    <div class="content"><p>All UMT students are welcome.</p></div>
+
+    <button class="collapsible">What should I bring?</button>
+    <div class="content"><p>Bring a water bottle, a hat and a pair of gloves.</p></div>
+
+    <button class="collapsible">Where is the meeting point?</button>
+    <div class="content"><p>We meet at the main gate at 8 a.m.</p></div>
+  </div>
+
+</div>
+
+<script src="lab7_ExerA.js"></script>
+</body>
+</html>
