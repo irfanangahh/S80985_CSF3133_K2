@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>KampusFit Club</title>
+<link rel="stylesheet" href="lab7_ExerB.css">
+</head>
+<body>
+
+<!-- Side navigation (fixed on the left) -->
+<nav class="sidenav">
+  <a href="#home">Home</a>
+  <a href="#about">About</a>
+  <a href="#coach">Coach</a>
+  <a href="#join">Join</a>
+</nav>
+
+<div class="main">
+
+  <!-- 1. Banner with transparent text on the image -->
+  <div class="banner" id="home">
+    <img src="ban.jpg" alt="Students exercising together on the field">
+    <div class="banner-text">
+      <h1>KampusFit Club</h1>
+      <p>Stay active. Stay strong. Stay together.</p>
+    </div>
+  </div>
+
+  <!-- About section -->
+  <section id="about" class="section">
+    <h2>About the Club</h2>
+    <p>KampusFit is a student club at UMT for everyone who wants to be healthy. We do group workouts, futsal, jogging and weekend hikes.</p>
+    <p>No experience needed. Just bring your shoes and a water bottle.</p>
+  </section>
+
+  <!-- 3. Coach section with profile card -->
+  <section id="coach" class="section">
+    <h2>Meet the Coach</h2>
+
+    <div class="card">
+      <img src="coach.jpg" alt="Coach David Goggins" class="card-img">
+      <h3>David Goggins</h3>
+      <p class="title">Head Coach, KampusFit</p>
+      <p>David has 5 years of experience in fitness training. He leads our morning workouts every Saturday.</p>
+
+      <!-- Social media links -->
+      <div class="social">
+        <a href="https://www.instagram.com/" target="_blank">Instagram</a>
+        <a href="https://www.facebook.com/" target="_blank">Facebook</a>
+        <a href="https://www.tiktok.com/" target="_blank">TikTok</a>
+      </div>
+
+      <a href="mailto:coach@kampusfit.com" class="contact-btn">Contact</a>
+    </div>
+  </section>
+
+  <!-- 4. Join section: form on an image -->
+  <section id="join" class="join-section">
+    <div class="form-box">
+      <h2>Join the Club</h2>
+
+      <!-- 5. Progress bar above the form -->
+      <div class="progress-container">
+        <div class="progress-bar" id="bar"></div>
+      </div>
+      <p id="percent">0%</p>
+      <p id="readyMessage"></p>
+
+      <form id="joinForm">
+        <label for="name">Name</label>
+        <input type="text" id="name" class="field" required>
+
+        <label for="email">E-mail</label>
+        <input type="email" id="email" class="field" required>
+
+        <label for="phone">Phone number</label>
+        <input type="tel" id="phone" class="field" required>
+
+        <label for="activity">Preferred activity</label>
+        <select id="activity" class="field" required>
+          <option value="">Choose one...</option>
+          <option>Gym workout</option>
+          <option>Futsal</option>
+          <option>Jogging</option>
+          <option>Hiking</option>
+        </select>
+
+        <button type="submit">Submit</button>
+      </form>
+    </div>
+  </section>
+
+</div>
+
+<script src="lab7_ExerB.js"></script>
+</body>
+</html>
