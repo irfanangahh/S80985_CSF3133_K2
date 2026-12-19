@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Web Development Quiz</title>
+<link rel="stylesheet" href="stylo.css">
+</head>
+<body>
+
+<!-- Header that introduces the quiz -->
+<header>
+  <h1>Web Development Quiz</h1>
+  <p>Answer each question before the time runs out.</p>
+</header>
+
+<main>
+
+  <!-- Section for the question, the options and the timer -->
+  <section id="quizBox" class="box">
+    <div class="top-row">
+      <span id="questionNumber">Question 1</span>
+      <span id="timer">Time: 15</span>
+    </div>
+
+    <h2 id="questionText"></h2>
+    <div id="options"></div>
+
+    <!-- Button to submit the answer and go to the next question -->
+    <button id="actionBtn">Submit Answer</button>
+  </section>
+
+  <!-- Section to show correct or incorrect feedback -->
+  <section id="feedbackBox" class="box">
+    <p id="feedback"></p>
+  </section>
+
+</main>
+
+<!-- Footer shows the score -->
+<footer>
+  <p id="score">Score: 0</p>
+  <button id="restartBtn">Play Again</button>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
