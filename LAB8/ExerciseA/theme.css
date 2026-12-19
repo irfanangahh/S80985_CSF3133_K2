@@ -1,0 +1,142 @@
+/* Theme variables. These override Bootstrap's default look */
+:root {
+  --brand: #0E7490;
+  --brand-dark: #0B3C49;
+  --brand-sand: #FDF6E7;
+  --brand-accent: #F2B544;
+
+  --bs-primary: #0E7490;
+  --bs-primary-rgb: 14, 116, 144;
+  --bs-body-color: #22333B;
+  --bs-body-font-family: "Segoe UI", Arial, sans-serif;
+}
+
+/* Smooth scrolling, and leave space for the sticky navbar */
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 70px;
+}
+
+/* Headings use the Google Font */
+h1, h2, h3, h4, h5, h6, .navbar-brand {
+  font-family: "Playfair Display", serif;
+}
+
+/* Navbar */
+.navbar {
+  background-color: var(--brand-dark);
+}
+
+.navbar .nav-link.active {
+  color: var(--brand-accent);
+}
+
+/* My own branded button */
+.btn-brand {
+  background-color: var(--brand-accent);
+  border-color: var(--brand-accent);
+  color: var(--brand-dark);
+  font-weight: 600;
+}
+
+.btn-brand:hover {
+  background-color: #e0a12f;
+  border-color: #e0a12f;
+  color: var(--brand-dark);
+}
+
+/* Hero slides */
+.hero-slide {
+  height: 450px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 0 60px;
+  color: #fff;
+  text-shadow: 1px 2px 4px rgba(0, 0, 0, 0.6);
+  background-size: cover;
+  background-position: center;
+}
+
+.hero1 {
+  background-image: linear-gradient(135deg, #0E7490, #0B3C49);
+}
+
+.hero2 {
+  background-image: linear-gradient(135deg, #F2B544, #0E7490);
+}
+
+.hero3 {
+  background-image: linear-gradient(135deg, #0B3C49, #0E7490);
+}
+
+/* Section titles with an accent underline */
+.section-title {
+  color: var(--brand-dark);
+  margin-bottom: 30px;
+}
+
+.section-title::after {
+  content: "";
+  display: block;
+  width: 40px;
+  height: 3px;
+  background-color: var(--brand-accent);
+  margin-top: 8px;
+}
+
+.section-title.text-center::after {
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.faq-title {
+  color: var(--brand-dark);
+}
+
+/* Sand background */
+.bg-sand {
+  background-color: var(--brand-sand);
+}
+
+/* Room cards */
+.room-pic {
+  height: 150px;
+  background-size: cover;
+}
+
+.room1 {
+  background-image: linear-gradient(135deg, #8ecbd9, #0E7490);
+}
+
+.room2 {
+  background-image: linear-gradient(135deg, #F2B544, #0E7490);
+}
+
+.room3 {
+  background-image: linear-gradient(135deg, #bfe3ec, #0B3C49);
+}
+
+.card {
+  transition: box-shadow 0.2s;
+}
+
+.card:hover {
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.15);
+}
+
+/* Footer */
+footer {
+  background-color: var(--brand-dark);
+  color: #fff;
+}
+
+footer a {
+  color: #fff;
+}
+
+footer a:hover {
+  color: var(--brand-accent);
+}
